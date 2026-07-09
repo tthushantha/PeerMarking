@@ -1,0 +1,60 @@
+@PeerMarking_HostAddress = http://localhost:5084
+
+GET {{PeerMarking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{PeerMarking_HostAddress}}/api/Students/
+Accept: application/json
+
+###
+
+GET {{PeerMarking_HostAddress}}/api/Students/1
+Accept: application/json
+
+###
+
+GET {{PeerMarking_HostAddress}}/api/batches/1/students
+Accept: application/json
+
+###
+
+GET {{PeerMarking_HostAddress}}/api/batches
+Accept: application/json
+
+###
+
+POST {{PeerMarking_HostAddress}}/api/batches
+Content-Type: application/json
+{
+  "batchName": "Software Engineering 2026"
+}
+
+###
+
+PUT {{PeerMarking_HostAddress}}/api/batches/1
+Content-Type: application/json
+{
+  "batchName": "Software Engineering 2025"
+}
+
+###
+
+DELETE {{PeerMarking_HostAddress}}/api/batches/2
+Content-Type: application/json
+
+###
+
+PUT {{PeerMarking_HostAddress}}/api/students/2
+Content-Type: application/json
+{
+  "lastName": "kanchi"
+}
+
+###
+
+DELETE {{PeerMarking_HostAddress}}/api/students/2
+Content-Type: application/json
+
+###
