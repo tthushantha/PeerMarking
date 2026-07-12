@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PeerMarking")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09580fd0ae7a2ff3e9c625c8e61d520c52ffe955")]
 [assembly: System.Reflection.AssemblyProductAttribute("PeerMarking")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PeerMarking")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

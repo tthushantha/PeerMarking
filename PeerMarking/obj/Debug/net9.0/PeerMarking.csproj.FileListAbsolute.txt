@@ -192,3 +192,4 @@ C:\Users\admin\source\repos\PeerMarking\PeerMarking\bin\Debug\net9.0\runtimes\wi
 C:\Users\admin\source\repos\PeerMarking\PeerMarking\bin\Debug\net9.0\CsvHelper.dll
 C:\Users\admin\source\repos\PeerMarking\PeerMarking\bin\Debug\net9.0\BCrypt-Net-Next.dll
 C:\Users\admin\source\repos\PeerMarking\PeerMarking\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\admin\source\repos\PeerMarking\PeerMarking\obj\Debug\net9.0\PeerMarking.sourcelink.json

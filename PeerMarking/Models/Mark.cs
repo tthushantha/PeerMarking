@@ -21,6 +21,10 @@ public partial class Mark
 
     public DateTime SubmittedAt { get; set; }
 
+    public int StudentId { get; set; }
+
+    public virtual Student Student { get; set; } = null!;
+
     public virtual RubricCriterion Criteria { get; set; } = null!;
 
     public virtual PresentationSession Session { get; set; } = null!;

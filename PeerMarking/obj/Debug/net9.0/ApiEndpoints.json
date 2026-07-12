@@ -302,6 +302,75 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "PeerMarking.Controllers.MarkersController",
+    "Method": "GetMarkerSession",
+    "RelativePath": "api/markers/{id}/session",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarkersController",
+    "Method": "MarkerLogin",
+    "RelativePath": "api/markers/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PeerMarking.DTOs.MarkerLoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarksController",
+    "Method": "SubmitMarks",
+    "RelativePath": "api/marks",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PeerMarking.DTOs.SubmitMarksRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarksController",
+    "Method": "UpdateMark",
+    "RelativePath": "api/marks/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "PeerMarking.DTOs.UpdateMarkRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "PeerMarking.Controllers.RubricsController",
     "Method": "GetAllRubrics",
     "RelativePath": "api/Rubrics",
@@ -516,6 +585,75 @@
     "Method": "DeleteSession",
     "RelativePath": "api/Sessions/{id}",
     "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarkersController",
+    "Method": "GetSessionMarkers",
+    "RelativePath": "api/sessions/{id}/markers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarkersController",
+    "Method": "ResetMarkerCredentials",
+    "RelativePath": "api/sessions/{id}/markers/{mid}/reset",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "mid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarksController",
+    "Method": "GetSessionMarks",
+    "RelativePath": "api/sessions/{id}/marks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PeerMarking.Controllers.MarksController",
+    "Method": "GetSummary",
+    "RelativePath": "api/sessions/{id}/marks/summary",
+    "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [

@@ -261,6 +261,7 @@ namespace PeerMarking.Controllers
                 new Claim(ClaimTypes.Email,            auth.Lecturer.Email),
                 new Claim("firstName",                 auth.Lecturer.FirstName),
                 new Claim("lastName",                  auth.Lecturer.LastName),
+                new Claim(ClaimTypes.Role,"Lecturer")
             };
 
             var token = new JwtSecurityToken(
